@@ -21,9 +21,9 @@ The **Repository Archaeologist** reads the Git graph; the **Restoration Architec
 ## Recording and current source state
 
 - Video length: **4:57**; size: **44,290,088 bytes**; SHA-256: `c9cf61879fab44e896d441490efc923302442aa90242cb0694f89e9029f6febb`.
-- The video was recorded at source commit **`69048f2`**.
-- Current public source tip: **`0f1898a`** (`9256bb6` adds inert Markdown rendering for untrusted evidence names on top of `88fc715`); the source test suite runs **208 tests, 0 failed, 3 skipped**, with CI green.
-- The recording predates the later dossier-exhibit re-render gate and the inert-Markdown hardening; both are covered by current source code and tests and are not claimed in the video.
+- The video was recorded at source commit **`cf99137`** (12 commits before `69048f2`); its on-screen status cards show that older snapshot (`cf99137`, 141 tests, 0 failures).
+- Current code/test record: **`6151b17`** (integrates the structured/legacy fingerprint gate fix and evidence-escaping hardening on top of `9256bb6`, inert Markdown rendering for untrusted evidence names, and `88fc715`); the source test suite runs **211 tests, 0 failed, 3 environment-specific skips**, with CI green (run `51247306142`). Documentation-only commits after `6151b17` do not change code or tests; the current public tip is `a183caf`.
+- The recording predates the later dossier-exhibit re-render gate, the Markdown hardening, and the gate compatibility work; all three are covered by current source code and tests but are not claimed in the video.
 
 ## Files
 
